@@ -23,9 +23,13 @@ jobs:
           else
             echo "should_run=true" >> $GITHUB_OUTPUT
           fi
+
   nightly:
     needs: check
     if: needs.check.outputs.should_run == 'true'
     uses: charmbracelet/meta/.github/workflows/nightly.yml@main
+    permissions:
+      id-token: write
+      contents: read
     secrets:
       goreleaser_key: ${{ secrets.GORELEASER_KEY }}
