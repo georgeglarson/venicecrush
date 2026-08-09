@@ -1,0 +1,19 @@
+internal/lsp/manager_singlefile_test.go
+  s_eb45f26c50e231::t_43e4e8a71770c1 31,33-40,45-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "9862971572758e30c168994a7c8cc051ca6ec99f",
+  "prompts": {},
+  "sessions": {
+    "s_eb45f26c50e231": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4d568363-edd0-4da0-9afd-d5d41bbe5e46",
+        "model": "claude-opus-5"
+      },
+      "human_author": "george larson <george.g.larson@gmail.com>"
+    }
+  }
+}
